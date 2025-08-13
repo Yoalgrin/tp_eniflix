@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/ENIflix.iml" filepath="$PROJECT_DIR$/.idea/ENIflix.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/eniflix.iml" filepath="$PROJECT_DIR$/.idea/eniflix.iml" />
     </modules>
   </component>
 </project>
